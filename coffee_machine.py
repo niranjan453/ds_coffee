@@ -73,11 +73,11 @@ class IngredientStore:
         self.__matcha       -= matcha
 
     def status(self):
-        print("\n  📦  Ingredient Levels")
-        print(f"      ☕ Coffee Beans : {self.__coffee_beans}g")
-        print(f"      🥛 Milk         : {self.__milk}ml")
-        print(f"      💧 Hot Water    : {self.__hot_water}ml")
-        print(f"      🍵 Matcha       : {self.__matcha}g")
+        print("\n    Ingredient Levels")
+        print(f"       Coffee Beans : {self.__coffee_beans}g")
+        print(f"       Milk         : {self.__milk}ml")
+        print(f"       Hot Water    : {self.__hot_water}ml")
+        print(f"       Matcha       : {self.__matcha}g")
 
 
 
@@ -149,7 +149,7 @@ class Espresso(Beverage):
         self.add_ingredients()
 
     def serve(self):
-        print(f"\n  ✅  Your {self.name} is ready! Enjoy the bold shot.\n")
+        print(f"\n    Your {self.name} is ready! Enjoy the bold shot.\n")
 
 
 
@@ -174,7 +174,7 @@ class Americano(Espresso):
         self.add_ingredients()
 
     def serve(self):
-        print(f"\n  ✅  Your {self.name} is ready! Smooth and rich.\n")
+        print(f"\n    Your {self.name} is ready! Smooth and rich.\n")
 
 
 
@@ -204,7 +204,7 @@ class MilkCoffee(Espresso):
         self.add_ingredients()
 
     def serve(self):
-        print(f"\n  ✅  Your {self.name} is ready! Creamy perfection.\n")
+        print(f"\n    Your {self.name} is ready! Creamy perfection.\n")
 
 
 class Latte(MilkCoffee):
@@ -227,7 +227,7 @@ class Latte(MilkCoffee):
         self.add_ingredients()
 
     def serve(self):
-        print(f"\n  ✅  Your {self.name} is ready! Silky and smooth.\n")
+        print(f"\n    Your {self.name} is ready! Silky and smooth.\n")
 
 
 class Cappuccino(MilkCoffee):
@@ -251,7 +251,7 @@ class Cappuccino(MilkCoffee):
         self.add_ingredients()
 
     def serve(self):
-        print(f"\n  ✅  Your {self.name} is ready! Bold and frothy.\n")
+        print(f"\n    Your {self.name} is ready! Bold and frothy.\n")
 
 
 class Mocha(MilkCoffee):
@@ -278,7 +278,7 @@ class Mocha(MilkCoffee):
         print(f"\n  ✅  Your {self.name} is ready! Chocolatey indulgence.\n")
 
 
-# ─────────────────────────────────────────────────────────────
+
 # SECTION 4 — TEA HIERARCHY (Separate Inheritance Branch)
 
 
